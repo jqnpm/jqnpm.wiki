@@ -11,13 +11,17 @@ Please edit as you see fit - open source is a collaborative effort.
 - https://github.com/joelpurra/jq-fallbacks
 - https://github.com/joelpurra/jq-object-sorting
 - https://github.com/joelpurra/jq-key-counter
-- https://github.com/joelpurra/jq-dry
+- https://github.com/joelpurra/jq-zeros
 - https://github.com/joelpurra/jq-stress
+- https://github.com/joelpurra/jq-dry
+- https://github.com/joelpurra/jq-bugfix-jq-552 (detection/workaround for [`jq` issue #552](https://github.com/stedolan/jq/issues/552))
 - [*Your package here!*](https://github.com/joelpurra/jqnpm/wiki/Home/_edit)
 
-See the listed packages for inspiration, as well as [the `jq.json` template](https://github.com/joelpurra/jqnpm/blob/master/BUILDING.md#larger-jqjson-example).
+See the listed packages for inspiration, as well as the `jqnpm generate` template.
 
 ### Example usage
 
-In your package/project folder `jq-cool-tool`, run `jqnpm init && jqnpm install joelpurra/jq-object-sorting`, in `jq-cool-tool/jq/main.jq` add `import "joelpurra/jq-object-sorting" as ObjectSorting;` and use with `{ "b": 50, "a": 100} | ObjectSorting::byValueDesc` to get `{ "a": 100, "b": 50 }`.
-```
+- Run `jqnpm generate` and `cd <package name>`
+- `jqnpm install joelpurra/jq-object-sorting`.
+- In `<package name>/jq/main.jq` add `import "joelpurra/jq-object-sorting" as ObjectSorting;`
+- Use with `{ "b": 50, "a": 100} | ObjectSorting::byValueDesc` to get `{ "a": 100, "b": 50 }`.
