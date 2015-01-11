@@ -11,6 +11,8 @@ Please edit as you see fit - open source is a collaborative effort.
 - https://github.com/joelpurra/jq-fallbacks
 - https://github.com/joelpurra/jq-object-sorting
 - https://github.com/joelpurra/jq-key-counter
+- https://github.com/joelpurra/jq-dry
+- https://github.com/joelpurra/jq-stress
 - [*Your package here!*](https://github.com/joelpurra/jqnpm/wiki/Home/_edit)
 
 See the listed packages for inspiration, as well as [the `jq.json` template](https://github.com/joelpurra/jqnpm/blob/master/BUILDING.md#larger-jqjson-example).
