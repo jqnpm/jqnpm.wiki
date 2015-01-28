@@ -18,6 +18,9 @@ Please edit as you see fit - open source is a collaborative effort.
 - https://github.com/joelpurra/jq-counter-buckets
 - https://github.com/joelpurra/jq-ratio-buckets
 - https://github.com/joelpurra/jq-interval-buckets
+- https://github.com/joelpurra/jq-bigint
+- https://github.com/joelpurra/jq-random-prng-bsd
+- https://github.com/joelpurra/jq-random-prng-microsoft
 - https://github.com/joelpurra/jq-bugfix-jq-552 (detection/workaround for [`jq` issue #552](https://github.com/stedolan/jq/issues/552))
 - [*Your package here!*](https://github.com/joelpurra/jqnpm/wiki/Home/_edit)
 
